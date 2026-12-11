@@ -1,0 +1,239 @@
+[
+    {
+        "name": "Song Vansak",
+        "id": "700099999",
+        "sem": "6",
+        "year": "2027",
+        "groups": [
+            "1E2",
+            "1E3",
+            "1E2",
+            "1E2",
+            "1E4",
+            "1E4",
+            "1E3",
+            "1E3",
+            "1E3",
+            "1E1",
+            "1E1",
+            "1E4",
+            "1E4",
+            "1E4",
+            "1E4"
+        ],
+        "units": [
+            "Mathematics 2",
+            "Cyber Security",
+            "Programming",
+            "Critical Thinking",
+            "Listening",
+            "Public Speaking",
+            "Physics 1",
+            "Writing and Research Skills",
+            "Reading",
+            "Data Science",
+            "Data Analysis",
+            "Software Engineering",
+            "Software Developer",
+            "Computer Science"
+        ]
+    },
+    {
+        "name": "Song Vansith",
+        "id": "700088888",
+        "sem": "1",
+        "year": "2029",
+        "groups": [
+            "1E4",
+            "1E4",
+            "1E2",
+            "1E2",
+            "1E1"
+        ],
+        "units": [
+            "Programming",
+            "Mathematics 2",
+            "Physics 1",
+            "Writing and Research Skills",
+            "Critical Thinking"
+        ]
+    },
+    {
+        "name": "Say Puthi",
+        "id": "700077777",
+        "sem": "7",
+        "year": "2030",
+        "groups": [
+            "1E2",
+            "1E4",
+            "1E4",
+            "1E2"
+        ],
+        "units": [
+            "Mathematics 2",
+            "Programming",
+            "Physics 1",
+            "Writing and Research Skills"
+        ]
+    },
+    {
+        "name": "Yat Kimsong",
+        "id": "700055555",
+        "sem": "1",
+        "year": "2025",
+        "groups": [
+            "1E2",
+            "1E4",
+            "1E2",
+            "1E2"
+        ],
+        "units": [
+            "Writing and Research Skills",
+            "Physics 1",
+            "Mathematics 2",
+            "Programming"
+        ]
+    },
+    {
+        "name": "Lor Hengleap",
+        "id": "700066666",
+        "sem": "5",
+        "year": "2026",
+        "groups": [
+            "1E2",
+            "1E2",
+            "1E2",
+            "1E2"
+        ],
+        "units": [
+            "Programming",
+            "Physics 1",
+            "Mathematics 2",
+            "Writing and Research Skills"
+        ]
+    },
+    {
+        "name": "Chue Yuie",
+        "id": "700044444",
+        "sem": "1",
+        "year": "2030",
+        "groups": [
+            "1E2",
+            "1E2"
+        ],
+        "units": [
+            "Physics 1",
+            "Writing and Research Skills"
+        ]
+    },
+    {
+        "name": "Oni Chan",
+        "id": "700033333",
+        "sem": "9",
+        "year": "2028",
+        "groups": [
+            "1E4",
+            "1E4",
+            "1E4",
+            "1E4"
+        ],
+        "units": [
+            "Programming",
+            "Physics 1",
+            "Mathematics 2",
+            "Writing and Research Skills"
+        ]
+    },
+    {
+        "name": "Violet Evergarden",
+        "id": "700022222",
+        "sem": "1",
+        "year": "2029",
+        "groups": [
+            "1E1",
+            "1E1",
+            "1E1",
+            "1E3",
+            "1E3",
+            "1E4",
+            "1E4",
+            "1E4"
+        ],
+        "units": [
+            "Programming",
+            "Public Speaking",
+            "Cyber Security",
+            "Reading",
+            "Listening",
+            "Software Engineering",
+            "Data Science",
+            "Data Analysis"
+        ]
+    },
+    {
+        "name": "Emma Veil",
+        "id": "700011111",
+        "sem": "1",
+        "year": "2030",
+        "groups": [
+            "1E1",
+            "1E1",
+            "1E3",
+            "1E3",
+            "1E3",
+            "1E4",
+            "1E4",
+            "1E4",
+            "1E4"
+        ],
+        "units": [
+            "Cyber Security",
+            "Public Speaking",
+            "Critical Thinking",
+            "Writing and Research Skills",
+            "Mathematics 2",
+            "Listening",
+            "Reading",
+            "Physics 1",
+            "Programming"
+        ]
+    },
+    {
+        "name": "Lady Furina",
+        "id": "700009999",
+        "sem": "3",
+        "year": "2027",
+        "groups": [
+            "1E2",
+            "1E2",
+            "1E2",
+            "1E2",
+            "1E4",
+            "1E3",
+            "1E3",
+            "1E1",
+            "1E1",
+            "1E1",
+            "1E3",
+            "1E3",
+            "1E4",
+            "1E4"
+        ],
+        "units": [
+            "Writing and Research Skills",
+            "Cyber Security",
+            "Software Engineering",
+            "Computer Science",
+            "Data Analysis",
+            "Programming",
+            "Reading",
+            "Physics 1",
+            "Listening",
+            "Software Developer",
+            "Mathematics 2",
+            "Public Speaking",
+            "Critical Thinking",
+            "Data Science"
+        ]
+    }
+]
